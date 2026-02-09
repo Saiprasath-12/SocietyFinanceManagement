@@ -1,0 +1,32 @@
+<h2 style="color: #ffc107; font-weight: 600; margin-top: 40px;">Active Members (Last 12 Months)</h2>
+<table style="
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #f8f9fa;
+    background-color: #111;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.2);
+">
+    <thead>
+        <tr style="background-color: #222;">
+            <th style="padding: 12px 15px; border: 1px solid #444; text-align: left; color: #ffc107;">Name</th>
+            <th style="padding: 12px 15px; border: 1px solid #444; text-align: left; color: #ffc107;">Flat No</th>
+            <th style="padding: 12px 15px; border: 1px solid #444; text-align: left; color: #ffc107;">Phone</th>
+            <th style="padding: 12px 15px; border: 1px solid #444; text-align: left; color: #ffc107;">Email</th>
+            <th style="padding: 12px 15px; border: 1px solid #444; text-align: left; color: #ffc107;">Join Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for member in members %}
+        <tr style="border-bottom: 1px solid #333;">
+            <td style="padding: 12px 15px; border: 1px solid #444;">{{ member.name }}</td>
+            <td style="padding: 12px 15px; border: 1px solid #444;">{{ member.flat_no }}</td>
+            <td style="padding: 12px 15px; border: 1px solid #444;">{{ member.phone }}</td>
+            <td style="padding: 12px 15px; border: 1px solid #444;">{{ member.email }}</td>
+            <td style="padding: 12px 15px; border: 1px solid #444;">{{ member.join_date }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
